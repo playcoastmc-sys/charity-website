@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar Al Mousinine</title>
+    <link rel="icon" type="image/x-icon" href="image_237e8a1.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="image_237e8a1.jpg" alt="association logo" class="logo-image">
+                <h1 class="association">
+                    <span data-i18n="brand_name">Dar Al Mousinine</span>
+                    <span class="site-title" style="display:block;" data-i18n="assoc_subtitle">Association Musulmane de Bienfaisance</span>
+                </h1>
+            </a>
+
+            <nav class="nav">
+                <a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Gallery</a>
+                <a href="donate.html" class="nav-link"><button class="donate" data-i18n="nav_donate">Donate</button></a>
+                <div class="lang-switcher">
+                    <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+                    <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <span class="hero-badge" data-i18n="hero_badge">Meknès, Morocco</span>
+                    <h1 class="hero-title" data-i18n="hero_title">Dignity, Care, and Community for Our Elders</h1>
+                    <p class="hero-description" data-i18n="hero_desc">
+                        At Dar Al Mousinine (Association Musulmane de Bienfaisance), we provide warm shelter,
+                        daily meals, healthcare, and companionship to seniors in need across Meknès.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#donate" class="btn-primary" data-i18n="hero_donate">Donate Now</a>
+                        <a href="about.html" class="btn-secondary" data-i18n="hero_learn">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-box">
+                    <img src="hero1.jpg" alt="Residents and caregivers at Dar Al Mousinine Meknès" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="donate" class="donate-section">
+            <div class="donate-card">
+                <h2 class="donate-title" data-i18n="don_title">Support Our Elders</h2>
+                <p class="donate-subtitle" data-i18n="don_sub">
+                    Every contribution directly funds meals, medication, and daily care at Dar Al Mousinine. No account required.
+                </p>
+
+                <div class="freq-toggle">
+                    <button type="button" class="freq-btn active" data-freq="one-time" data-i18n="freq_once">One-Time</button>
+                    <button type="button" class="freq-btn" data-freq="monthly" data-i18n="freq_monthly">Monthly</button>
+                </div>
+
+                <div class="amount-grid">
+                    <button type="button" class="amount-btn" data-amount="50" data-impact-key="impact_50" data-i18n="amt_50">50 MAD</button>
+                    <button type="button" class="amount-btn active" data-amount="100" data-impact-key="impact_100" data-i18n="amt_100">100 MAD</button>
+                    <button type="button" class="amount-btn" data-amount="250" data-impact-key="impact_250" data-i18n="amt_250">250 MAD</button>
+                    <button type="button" class="amount-btn" data-amount="500" data-impact-key="impact_500" data-i18n="amt_500">500 MAD</button>
+                </div>
+
+                <input type="number" id="custom-amount" class="custom-input" data-i18n-placeholder="custom_placeholder" placeholder="Or enter custom amount (MAD)" min="10">
+
+                <p id="impact-text" class="impact-text" data-i18n="impact_100">Covers essential daily hygiene and comfort supplies.</p>
+
+                <button type="button" id="proceed-donate" class="proceed-btn">Proceed to Donate (100 MAD)</button>
+
+                <div class="rib-box" id="rib-box">
+                    <p><strong data-i18n="rib_title">Direct Bank Transfer (Virement Bancaire)</strong></p>
+                    <p><span data-i18n="rib_beneficiary_label">Beneficiary:</span> <strong data-i18n="rib_beneficiary_val">Association Musulmane de Bienfaisance - Dar Al Mousinine (Meknès)</strong></p>
+                    <p><span data-i18n="rib_bank_label">Bank:</span> <strong>[Insert Bank Name, e.g., Banque Populaire / Attijariwafa]</strong></p>
+                    <p><span data-i18n="rib_num_label">RIB:</span> <strong id="rib-number" dir="ltr">000 000 0000000000000000 00</strong></p>
+                    <p id="transfer-instruction" class="transfer-instruction"></p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col column-1">
+                <img src="image_960ecfb7.jpg" alt="Association logo" class="footer-image">
+                <h2 class="column-1-h2" data-i18n="footer_brand">Dar Al Mousinine - Meknès</h2>
+                <p class="column-1-p" data-i18n="footer_mission">
+                    Dedicated to providing dignified housing, healthcare, and daily support for elderly residents in Meknès.
+                </p>
+            </div>
+
+            <div class="footer-col column-2">
+                <h2 class="footer-heading" data-i18n="footer_quick">Quick Links</h2>
+                <ul class="footer-list">
+                    <li><a href="index.html" class="footer-link" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" class="footer-link" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="contact.html" class="footer-link" data-i18n="nav_contact">Contact Us</a></li>
+                    <li><a href="gallery.html" class="footer-link" data-i18n="nav_gallery">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col column-3">
+                <h2 class="footer-heading" data-i18n="footer_involved">Get Involved</h2>
+                <a href="donate.html"><button class="footer-donate-btn" data-i18n="hero_donate">Donate Now</button></a>
+                <ul class="footer-list">
+                    <li><a href="contact.html" class="footer-link" data-i18n="footer_volunteer">Volunteer With Us</a></li>
+                    <li><a href="contact.html" class="footer-link" data-i18n="footer_sponsor">Sponsor a Resident</a></li>
+                    <li><a href="contact.html" class="footer-link" data-i18n="footer_visit">Organize a Visit</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col column-4">
+                <h2 class="footer-heading" data-i18n="footer_contact_title">Contact & Location</h2>
+                <ul class="footer-list">
+                    <li>📍 <span data-i18n="footer_address">Route d'Agourai, Meknès (VCFH+3Q6)</span></li>
+                    <li>📞 <a href="tel:+212535552893" dir="ltr">+212 5 35 55 28 93</a></li>
+                    <li>✉️ <a href="mailto:association.musulmane1913@gmail.com">association.musulmane1913@gmail.com</a></li>
+                    <li>🕒 <span data-i18n="footer_hours">Visiting Hours: Daily, 10:00 AM – 5:00 PM</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="bottom-footer">
+            <p class="footer-text" data-i18n="footer_copyright">&copy; 2026 Dar Al Mousinine - Association Musulmane de Bienfaisance, Meknès. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
